@@ -1,7 +1,6 @@
 {
     "version": "0.2.0",
     "configurations": [
-        
         {
             "name": "C/C++: cl.exe 生成和调试活动文件",
             "type": "cppvsdbg",
@@ -22,7 +21,12 @@
             "args": [],
             "stopAtEntry": false,
             "cwd": "D:\\msys64\\ucrt64\\bin",
-            "environment": [],
+            "environment": [
+                {
+                    "name": "TEMP",
+                    "value": "D:/tmp"
+                }
+            ],
             "externalConsole": false,
             "MIMode": "gdb",
             "miDebuggerPath": "gdb.exe",

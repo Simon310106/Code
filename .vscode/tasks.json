@@ -9,6 +9,7 @@
                 "/EHsc",
                 "/nologo",
                 "/Fe${fileDirname}\\${fileBasenameNoExtension}.exe",
+                "/Zc:__cplusplus",
                 "/std:c++latest",
                 "${file}"
             ],
